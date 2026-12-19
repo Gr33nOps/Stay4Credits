@@ -88,4 +88,4 @@ app/src/main/
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT, see [LICENSE](LICENSE).
