@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Refined Stay4Credits Dark Cinema Palette -->
+    <color name="s4c_base">#0F0F10</color>
+    <color name="s4c_sidebar">#151517</color>
+    <color name="s4c_surface">#1D1D20</color>
+    <color name="s4c_surface_hover">#26262A</color>
+    <color name="s4c_line">#2B2B30</color>
+
+    <color name="s4c_ink">#F5F5F7</color>
+    <color name="s4c_muted">#A6A6AE</color>
+
+    <color name="s4c_accent">#FFA98A</color>
+    <color name="s4c_accent_ink">#1F110B</color>
+    <color name="s4c_chip_active_bg">#36231C</color>
+
+    <color name="s4c_stay">#FFA98A</color>
+    <color name="s4c_stay_time">#FFA98A</color>
+    <color name="s4c_safe">#8CE5B0</color>
+
+    <color name="s4c_dimmer_overlay">#4D000000</color>
+    <color name="s4c_icon_bg">#151517</color>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Stay4Credits" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/s4c_accent</item>
+        <item name="colorOnPrimary">@color/s4c_accent_ink</item>
+        <item name="colorSecondary">@color/s4c_safe</item>
+        <item name="android:windowBackground">@color/s4c_base</item>
+        <item name="android:statusBarColor">@color/s4c_sidebar</item>
+        <item name="android:navigationBarColor">@color/s4c_sidebar</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+
+    <style name="Theme.Stay4Credits.BottomSheet" parent="Theme.Material3.Dark.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Stay4Credits.ModalBottomSheet</item>
+        <item name="android:backgroundDimAmount">0.8</item>
+    </style>
+
+    <style name="Stay4Credits.ModalBottomSheet" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="android:background">@android:color/transparent</item>
+    </style>
+</resources>

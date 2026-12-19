@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/s4c_base">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/s4c_base"
+        android:fitsSystemWindows="true"
+        android:orientation="vertical">
+
+        <!-- Persistent Top Header (#161616) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:background="@color/s4c_sidebar"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="16dp"
+            android:paddingEnd="10dp">
+
+            <com.google.android.material.appbar.MaterialToolbar
+                android:id="@+id/topToolbar"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@android:color/transparent"
+                app:contentInsetStart="0dp"
+                app:title="@string/app_name"
+                app:titleTextAppearance="@style/TextAppearance.Material3.TitleLarge"
+                app:titleTextColor="@color/s4c_ink" />
+
+            <ImageButton
+                android:id="@+id/btnSpoilerGuard"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Toggle Spoiler Guard"
+                android:padding="12dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_s4c_shield"
+                app:tint="@color/s4c_safe" />
+
+            <ImageButton
+                android:id="@+id/btnTheaterDimmer"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:layout_marginStart="2dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Toggle Theater Dimmer"
+                android:padding="12dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_s4c_moon"
+                app:tint="@color/s4c_muted" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/s4c_line" />
+
+        <!-- Fragment Host -->
+        <FrameLayout
+            android:id="@+id/fragmentContainer"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/s4c_line" />
+
+        <!-- Bottom Fixed 4-Tab Navigation Bar (#161616) -->
+        <com.google.android.material.tabs.TabLayout
+            android:id="@+id/mainTabLayout"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:background="@color/s4c_sidebar"
+            app:tabGravity="fill"
+            app:tabIndicatorHeight="0dp"
+            app:tabMode="fixed"
+            app:tabPaddingBottom="4dp"
+            app:tabPaddingEnd="4dp"
+            app:tabPaddingStart="4dp"
+            app:tabPaddingTop="6dp"
+            app:tabRippleColor="@color/s4c_surface" />
+    </LinearLayout>
+
+    <!-- Fullscreen Theater Dimmer Overlay (rgba(0,0,0,0.30)) -->
+    <View
+        android:id="@+id/theaterDimmerOverlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/s4c_dimmer_overlay"
+        android:clickable="false"
+        android:focusable="false"
+        android:visibility="gone" />
+
+</FrameLayout>

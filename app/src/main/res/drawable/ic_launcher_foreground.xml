@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Angled Open Clapperboard Top Bar (#F5F5F7, optically centered without clock sparks) -->
+    <path
+        android:fillColor="#F5F5F7"
+        android:pathData="M31.5,38.0 L68.2,28.8 C70.1,28.3 72.0,29.5 72.5,31.4 L74.0,37.2 C74.5,39.1 73.3,41.0 71.4,41.5 L34.7,50.7 C32.8,51.2 30.9,50.0 30.4,48.1 L28.9,42.3 C28.4,40.4 29.6,38.5 31.5,38.0 Z" />
+
+    <!-- Two Crisp Diagonal Cutouts in Top Clapper Bar (#0F0F10) -->
+    <path
+        android:fillColor="#0F0F10"
+        android:pathData="M40.5,36.2 L48.2,34.3 L44.4,47.8 L36.7,49.7 Z" />
+    <path
+        android:fillColor="#0F0F10"
+        android:pathData="M56.0,32.3 L63.7,30.4 L59.9,43.9 L52.2,45.8 Z" />
+
+    <!-- Clean Outlined Clapperboard Body (#F5F5F7) with neat cutout gap for the bottom-right clock -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M72.5,53.5 L72.5,51.0 C72.5,48.5 70.5,46.5 68.0,46.5 L34.5,46.5 C32.0,46.5 30.0,48.5 30.0,51.0 L30.0,71.5 C30.0,74.0 32.0,76.0 34.5,76.0 L57.5,76.0"
+        android:strokeColor="#F5F5F7"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.2" />
+
+    <!-- Bold Question Mark (?) centered in Clapperboard (#F5F5F7) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M46.0,56.8 C46.0,53.6 48.4,51.5 51.6,51.5 C54.8,51.5 57.0,53.5 57.0,56.2 C57.0,58.6 55.4,59.8 53.3,60.9 C52.0,61.6 51.4,62.4 51.4,64.0"
+        android:strokeColor="#F5F5F7"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.6" />
+    <path
+        android:fillColor="#F5F5F7"
+        android:pathData="M51.4,67.6a2.1,2.1 0,1 1,0 4.2a2.1,2.1 0,1 1,0 -4.2z" />
+
+    <!-- Minimal Clock nestled cleanly in bottom-right (#FFA98A warm coral, zero impact lines) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M81.5,69.5 A10.5,10.5 0,1 0,71.0 80.0"
+        android:strokeColor="#FFA98A"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.2" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M71.0,63.8 L71.0,69.8 L75.8,69.8"
+        android:strokeColor="#FFA98A"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.1" />
+
+</vector>
